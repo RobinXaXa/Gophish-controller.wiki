@@ -10,17 +10,17 @@ Finally, the program will retrieve a second tag (the second word in the name of 
 **Be Careful**, this mode imposes a rigorous nomenclature of groups, templates and senders .
 
 Here is a more concrete example:
-Group: [VIP] Group 1
+- Group: [VIP] Group 1
 
-Tempaltes: [VIP] DIGISEND Invoice; [VIP] DIGISEND Link; [ALL] TEST mail1; [VIP] MABOUTIQUE mail2
+- Tempaltes: [VIP] DIGISEND Invoice; [VIP] DIGISEND Link; [ALL] TEST mail1; [VIP] MABOUTIQUE mail2
 
-Senders : [VIP] DIGISEND; [VIP] MABOUTIQUE; [ALL] DIGISEND
+- Senders : [VIP] DIGISEND; [VIP] MABOUTIQUE; [ALL] DIGISEND
 
 The tag of the selected group is [VIP]
 The script created a pannel of the senders and templates usable for this group:
 
-TemplatePanel: [VIP] DIGISEND Invoice; [VIP] DIGISEND Link; [VIP] MABOUTIQUE mail2
-EmetPanel: [VIP] DIGISEND; [VIP] MABOUTIQUE
+- TemplatePanel: [VIP] DIGISEND Invoice; [VIP] DIGISEND Link; [VIP] MABOUTIQUE mail2
+- EmetPanel: [VIP] DIGISEND; [VIP] MABOUTIQUE
 
 We are at the creation of the first campaign, the verification of the last template used returns us OK
 The randomly selected template is:
