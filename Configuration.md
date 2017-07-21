@@ -5,8 +5,8 @@ The first section is for configuring the Gophish API connexion
 - API key
 
 [Gophish]
-gp_host: http://localhost:3333
-api_key: <YOUR KEY HERE>
+- gp_host: http://localhost:3333
+- api_key: <YOUR KEY HERE>
 
 Then, you have to edit the group section, there's currently two modes for group creation, "random" or "localisation"
 They will be explained later in this documentation
@@ -16,9 +16,9 @@ you have 3 variables to assign:
 - the absolute path of the CSV you want to import
 
 [Groups]
-attr_grp: 
-Nb_groups: 4
-csvinput: loc
+- attr_grp: 
+- Nb_groups: 4
+- csvinput: loc
 
 Once the groups section is properly set, we can now moove on to the campaigns section.
 here you also have 3 variables:
